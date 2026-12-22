@@ -1,5 +1,8 @@
 # Skygazer
 
+<img width="192" height="192" alt="icon-192" src="https://github.com/user-attachments/assets/c0ca5ca8-381f-42d5-b3c4-9c482483a99f" />
+
+
 **Skygazer** is an offline-first, zero-dependency Augmented Reality (AR) star finder and planetarium Progressive Web App (PWA). Point your phone or tablet at the night sky to identify stars, constellations, the Sun, Moon, and bright planets in real time—or explore the celestial sphere manually from any desktop or sensorless device.
 
 ---
